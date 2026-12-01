@@ -1,1 +1,0 @@
-# siltnamio-di-sistema
